@@ -98,7 +98,7 @@ function DashboardPage() {
 
   const handleDelete = async (id: string) => {
     try {
-      await api.post(`/monitor/${id}`);
+      await api.delete(`/monitor/${id}`);
       setMonitors((m) => m.filter((x) => x.monitorId !== id));
       toast.success("Monitor deleted");
     } catch (err: any) {
@@ -118,7 +118,7 @@ function DashboardPage() {
 
   const handleDeleteAll = async () => {
     try {
-      await api.post("/deletemonitorall");
+      await api.delete("/deletemonitorall");
       setMonitors([]);
       toast.success("All monitors deleted");
     } catch (err: any) {

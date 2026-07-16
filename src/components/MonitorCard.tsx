@@ -32,8 +32,7 @@ export function MonitorCard({
   onToggle,
 }: {
   monitor: Monitor;
-  onDelete: (id: string) => Promise<void> | void;
-  onToggle: (id: string) => Promise<void> | void;
+ c
 }) {
   const [busy, setBusy] = useState<"delete" | "toggle" | null>(null);
   const check = monitor.latestCheck;
